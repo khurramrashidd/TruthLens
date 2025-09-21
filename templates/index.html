@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TruthLens – Prototype Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="navbar">
+    <h1>TruthLens</h1>
+    <p class="tagline">AI-Powered Tool to Detect & Understand Misinformation</p>
+  </div>
+
+  <div class="container">
+    <div class="input-section card">
+      <h2>Check Content Credibility</h2>
+      <textarea id="inputText" rows="5" placeholder="Paste news, post, or content here..."></textarea>
+      <button onclick="analyzeText()">Analyze</button>
+      <div id="loading" class="loading hidden">Analyzing... Please wait.</div>
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <div class="grid">
+        <div class="card">
+          <h3>Credibility Score</h3>
+          <p id="score">--</p>
+        </div>
+
+        <div class="card">
+          <h3>Flagged Words</h3>
+          <p id="flagged">--</p>
+        </div>
+
+        <div class="card">
+          <h3>Explanation</h3>
+          <p id="explanation">--</p>
+        </div>
+      </div>
+
+      <h2 class="section-title">Future Features (Static Preview)</h2>
+      <div class="grid">
+        <div class="card feature-card">
+          <h3>🌐 Multilingual Support</h3>
+          <p>Detect misinformation across Indian languages.</p>
+        </div>
+        <div class="card feature-card">
+          <h3>🖼️ Heatmap Detection</h3>
+          <p>Highlight suspicious areas in text, images, or videos.</p>
+        </div>
+        <div class="card feature-card">
+          <h3>🎮 Gamified Learning</h3>
+          <p>Earn badges and rewards while learning to spot fake news.</p>
+        </div>
+        <div class="card feature-card">
+          <h3>🤝 Crowd Verification</h3>
+          <p>Combine AI with community voting for accuracy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f3f6fb;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #4285f4, #34a853, #fbbc05, #ea4335);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.navbar h1 {
+  margin: 0;
+}
+.navbar .tagline {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Input Section */
+textarea {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-size: 16px;
+  resize: none;
+  margin: 10px 0;
+}
+button {
+  background: #4285f4;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #3367d6;
+}
+
+/* Loading */
+.loading {
+  margin-top: 15px;
+  color: #ea4335;
+  font-weight: bold;
+}
+
+/* Dashboard Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.section-title {
+  margin-top: 30px;
+  text-align: left;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  textarea {
+    font-size: 14px;
+  }
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
