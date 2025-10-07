@@ -8,7 +8,7 @@ app = Flask(__name__)
 genai.configure(api_key="AIzaSyBtBi1kOWreLIRN4FEJcAB5chd83-zY3R4")
 
 # Use Gemini model
-model = genai.GenerativeModel("gemini-2.0-flash")
+model = genai.GenerativeModel("gemini-2.5-flash")
 
 @app.route("/")
 def home():
